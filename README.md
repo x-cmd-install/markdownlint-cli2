@@ -51,12 +51,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 18 | 0 | 1 | 0 | 17 |
-| last60d | 2026-09-29 | 0 | 49 | 0 | 2 | 0 | 61 |
-| 90d | 2026-08-30 | 0 | 76 | 0 | 5 | 0 | 101 |
-| last180d | 2026-06-01 | 0 | 149 | 0 | 11 | 0 | 222 |
-| 360d | 2025-12-03 | 0 | 222 | 0 | 25 | 1 | 359 |
-| last720d | 2024-12-08 | 0 | 444 | 0 | 51 | 1 | 667 |
+| 30d | 2026-10-30 | 0 | 17 | 0 | 1 | 0 | 17 |
+| last60d | 2026-09-30 | 0 | 49 | 0 | 2 | 0 | 61 |
+| 90d | 2026-08-31 | 0 | 74 | 0 | 5 | 0 | 101 |
+| last180d | 2026-06-02 | 0 | 146 | 0 | 11 | 0 | 222 |
+| 360d | 2025-12-04 | 0 | 221 | 0 | 25 | 1 | 359 |
+| last720d | 2024-12-09 | 0 | 443 | 0 | 51 | 1 | 667 |
 
 ## Improve this data
 
@@ -67,4 +67,4 @@ Install metadata for markdownlint-cli2 lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T05:15:31Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T04:17:17Z._
