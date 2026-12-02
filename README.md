@@ -41,32 +41,32 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 996 · **Forks**: 86 · **Open issues**: 168 · **Contributors**: 17
+- **Stars**: 997 · **Forks**: 86 · **Open issues**: 168 · **Contributors**: 17
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 760 · **Open PRs**: 0 · **Closed issues**: 167 · **Open issues**: 1 · **Commits**: 1481
+- **Releases**: 0 · **Merged PRs**: 762 · **Open PRs**: 0 · **Closed issues**: 167 · **Open issues**: 1 · **Commits**: 1481
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 18 | 0 | 1 | 0 | 12 |
-| last60d | 2026-10-02 | 0 | 50 | 0 | 2 | 0 | 58 |
-| 90d | 2026-09-02 | 0 | 75 | 0 | 5 | 0 | 97 |
-| last180d | 2026-06-04 | 0 | 147 | 0 | 11 | 0 | 217 |
-| 360d | 2025-12-06 | 0 | 222 | 0 | 25 | 1 | 353 |
-| last720d | 2024-12-11 | 0 | 439 | 0 | 51 | 1 | 662 |
+| 30d | 2026-11-02 | 0 | 18 | 0 | 1 | 0 | 12 |
+| last60d | 2026-10-03 | 0 | 52 | 0 | 1 | 0 | 58 |
+| 90d | 2026-09-03 | 0 | 77 | 0 | 5 | 0 | 97 |
+| last180d | 2026-06-05 | 0 | 149 | 0 | 11 | 0 | 217 |
+| 360d | 2025-12-07 | 0 | 224 | 0 | 25 | 1 | 353 |
+| last720d | 2024-12-12 | 0 | 441 | 0 | 51 | 1 | 657 |
 
 ## Distribution status
 
-Reported by **17** distros on [repology.org](https://repology.org/project/markdownlint-cli2). **5** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
+Reported by **17** distros on [repology.org](https://repology.org/project/markdownlint-cli2). **6** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
 | Arch | `0.24.2` | ✅ latest |
 | Homebrew | `0.24.2` | ✅ latest |
-| Fedora rawhide | `0.24.1` | ⚠️ outdated |
+| Fedora rawhide | `0.24.2` | ✅ latest |
 | Nix unstable | `0.24.2` | ✅ latest |
 
 ## Improve this data
@@ -78,4 +78,4 @@ Install metadata for markdownlint-cli2 lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T12:40:49Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T18:52:10Z._
