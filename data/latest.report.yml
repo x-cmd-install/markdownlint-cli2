@@ -7,7 +7,7 @@ about:
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-03T22:35:03Z
+  collectedAt: 2026-12-04T11:51:23Z
 timeline:
   created: 2020-07-03
   lastCommit: 2026-11-20
@@ -29,7 +29,7 @@ language:
 totalBytes: 226311
 recent:
   last30d:
-    since: 2026-11-03
+    since: 2026-11-04
     release: 0
     mergedPR: 18
     openPR: 0
@@ -37,15 +37,15 @@ recent:
     openIssue: 0
     commit: 12
   last60d:
-    since: 2026-10-04
+    since: 2026-10-05
     release: 0
-    mergedPR: 53
+    mergedPR: 52
     openPR: 0
     closedIssue: 1
     openIssue: 0
     commit: 58
   last90d:
-    since: 2026-09-04
+    since: 2026-09-05
     release: 0
     mergedPR: 76
     openPR: 0
@@ -53,7 +53,7 @@ recent:
     openIssue: 0
     commit: 97
   last180d:
-    since: 2026-06-06
+    since: 2026-06-07
     release: 0
     mergedPR: 150
     openPR: 0
@@ -61,7 +61,7 @@ recent:
     openIssue: 0
     commit: 217
   last360d:
-    since: 2025-12-08
+    since: 2025-12-09
     release: 0
     mergedPR: 224
     openPR: 0
@@ -69,13 +69,13 @@ recent:
     openIssue: 1
     commit: 353
   last720d:
-    since: 2024-12-13
+    since: 2024-12-14
     release: 0
     mergedPR: 442
     openPR: 0
     closedIssue: 51
     openIssue: 1
-    commit: 657
+    commit: 654
 total:
   release: 0
   mergedPR: 763
@@ -85,7 +85,7 @@ total:
   commit: 1481
 ---
 path: /home/runner/.x-repo/github.com/DavidAnson/markdownlint-cli2
-collectedAt: 2026-12-03T22:35:05Z
+collectedAt: 2026-12-04T11:51:25Z
 loc:
   Json:
     code: 7318
