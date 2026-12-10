@@ -29,9 +29,9 @@
   binnames:
     - markdownlint-cli2
   visiblename: markdownlint-cli2
-  version: 0.24.1
-  origversion: 0.24.1-1.fc44
-  status: outdated
+  version: 0.24.2
+  origversion: 0.24.2-1.fc44
+  status: newest
   summary: A command-line tool for linting Markdown/CommonMark files
   licenses:
     - BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT AND PSF-2.0
@@ -57,9 +57,9 @@
   binnames:
     - markdownlint-cli2
   visiblename: markdownlint-cli2
-  version: 0.24.1
-  origversion: 0.24.1-1.fc45
-  status: outdated
+  version: 0.24.2
+  origversion: 0.24.2-1.fc45
+  status: newest
   summary: A command-line tool for linting Markdown/CommonMark files
   licenses:
     - BSD-2-Clause AND BSD-3-Clause AND ISC AND MIT AND PSF-2.0
