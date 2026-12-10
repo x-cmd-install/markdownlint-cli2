@@ -41,22 +41,33 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,001 · **Forks**: 86 · **Open issues**: 169 · **Contributors**: 17
+- **Stars**: 1,002 · **Forks**: 86 · **Open issues**: 169 · **Contributors**: 17
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 768 · **Open PRs**: 0 · **Closed issues**: 167 · **Open issues**: 2 · **Commits**: 1481
+- **Releases**: 0 · **Merged PRs**: 769 · **Open PRs**: 0 · **Closed issues**: 167 · **Open issues**: 2 · **Commits**: 1481
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 22 | 0 | 1 | 1 | 8 |
-| last60d | 2026-10-10 | 0 | 55 | 0 | 1 | 1 | 54 |
-| 90d | 2026-09-10 | 0 | 76 | 0 | 5 | 1 | 89 |
-| last180d | 2026-06-12 | 0 | 151 | 0 | 11 | 1 | 204 |
-| 360d | 2025-12-14 | 0 | 229 | 0 | 25 | 2 | 350 |
-| last720d | 2024-12-19 | 0 | 444 | 0 | 51 | 2 | 650 |
+| 30d | 2026-11-10 | 0 | 23 | 0 | 0 | 1 | 8 |
+| last60d | 2026-10-11 | 0 | 56 | 0 | 1 | 1 | 54 |
+| 90d | 2026-09-11 | 0 | 76 | 0 | 4 | 1 | 89 |
+| last180d | 2026-06-13 | 0 | 152 | 0 | 11 | 1 | 204 |
+| 360d | 2025-12-15 | 0 | 227 | 0 | 25 | 2 | 350 |
+| last720d | 2024-12-20 | 0 | 444 | 0 | 50 | 2 | 647 |
+
+## Distribution status
+
+Reported by **17** distros on [repology.org](https://repology.org/project/markdownlint-cli2). **9** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.24.2` | ✅ latest |
+| Homebrew | `0.24.2` | ✅ latest |
+| Fedora rawhide | `0.24.2` | ✅ latest |
+| Nix unstable | `0.24.2` | ✅ latest |
 
 ## Improve this data
 
@@ -67,4 +78,4 @@ Install metadata for markdownlint-cli2 lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T08:19:04Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T11:49:47Z._
