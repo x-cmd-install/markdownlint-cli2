@@ -45,18 +45,29 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 775 · **Open PRs**: 0 · **Closed issues**: 167 · **Open issues**: 3 · **Commits**: 1481
+- **Releases**: 0 · **Merged PRs**: 776 · **Open PRs**: 0 · **Closed issues**: 167 · **Open issues**: 3 · **Commits**: 1481
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 27 | 0 | 0 | 2 | 0 |
-| last60d | 2026-10-17 | 0 | 54 | 0 | 1 | 2 | 38 |
-| 90d | 2026-09-17 | 0 | 77 | 0 | 3 | 2 | 75 |
-| last180d | 2026-06-19 | 0 | 151 | 0 | 11 | 2 | 191 |
-| 360d | 2025-12-21 | 0 | 232 | 0 | 24 | 3 | 343 |
-| last720d | 2024-12-26 | 0 | 449 | 0 | 50 | 3 | 644 |
+| 30d | 2026-11-17 | 0 | 26 | 0 | 0 | 2 | 0 |
+| last60d | 2026-10-18 | 0 | 55 | 0 | 1 | 2 | 38 |
+| 90d | 2026-09-18 | 0 | 78 | 0 | 3 | 2 | 75 |
+| last180d | 2026-06-20 | 0 | 152 | 0 | 11 | 2 | 191 |
+| 360d | 2025-12-22 | 0 | 233 | 0 | 24 | 3 | 343 |
+| last720d | 2024-12-27 | 0 | 450 | 0 | 50 | 3 | 643 |
+
+## Distribution status
+
+Reported by **17** distros on [repology.org](https://repology.org/project/markdownlint-cli2). **9** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.24.2` | ✅ latest |
+| Homebrew | `0.24.2` | ✅ latest |
+| Fedora rawhide | `0.24.2` | ✅ latest |
+| Nix unstable | `0.24.2` | ✅ latest |
 
 ## Improve this data
 
@@ -67,4 +78,4 @@ Install metadata for markdownlint-cli2 lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T10:30:14Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T03:44:18Z._
