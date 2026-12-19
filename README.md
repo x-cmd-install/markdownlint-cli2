@@ -14,12 +14,12 @@ x install markdownlint-cli2
 
 ## Code insight
 
-Total: **13,287** lines of code across **155** files in the top 5 languages.
+Total: **13,401** lines of code across **156** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 7,318 | 0 | 2 | 33 |
-| JavaScript | 5,847 | 768 | 655 | 98 |
+| Json | 7,323 | 0 | 2 | 33 |
+| JavaScript | 5,956 | 784 | 662 | 99 |
 | Yaml | 53 | 0 | 0 | 15 |
 | Toml | 32 | 0 | 5 | 8 |
 | Dockerfile | 19 | 8 | 6 | 1 |
@@ -41,22 +41,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,007 · **Forks**: 85 · **Open issues**: 170 · **Contributors**: 17
+- **Stars**: 1,005 · **Forks**: 85 · **Open issues**: 170 · **Contributors**: 17
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 778 · **Open PRs**: 1 · **Closed issues**: 168 · **Open issues**: 2 · **Commits**: 1481
+- **Releases**: 0 · **Merged PRs**: 780 · **Open PRs**: 0 · **Closed issues**: 169 · **Open issues**: 1 · **Commits**: 1526
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 28 | 1 | 1 | 1 | 0 |
-| last60d | 2026-10-19 | 0 | 52 | 1 | 2 | 1 | 38 |
-| 90d | 2026-09-19 | 0 | 80 | 1 | 4 | 1 | 75 |
-| last180d | 2026-06-21 | 0 | 154 | 1 | 11 | 1 | 191 |
-| 360d | 2025-12-23 | 0 | 235 | 1 | 25 | 2 | 343 |
-| last720d | 2024-12-28 | 0 | 452 | 1 | 51 | 2 | 643 |
+| 30d | 2026-11-19 | 0 | 30 | 0 | 2 | 0 | 45 |
+| last60d | 2026-10-20 | 0 | 53 | 0 | 3 | 0 | 83 |
+| 90d | 2026-09-20 | 0 | 82 | 0 | 5 | 0 | 120 |
+| last180d | 2026-06-22 | 0 | 154 | 0 | 12 | 0 | 236 |
+| 360d | 2025-12-24 | 0 | 237 | 0 | 26 | 1 | 388 |
+| last720d | 2024-12-29 | 0 | 454 | 0 | 51 | 1 | 688 |
 
 ## Improve this data
 
@@ -67,4 +67,4 @@ Install metadata for markdownlint-cli2 lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T02:57:22Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T02:54:05Z._
