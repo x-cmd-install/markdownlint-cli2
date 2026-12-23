@@ -30,7 +30,7 @@ x install markdownlint-cli2
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 0/6 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/10 approved changesets -- score normalized to 0
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -41,22 +41,22 @@ x install markdownlint-cli2
 
 ## 流行度
 
-- **Star**: 1,012 · **Fork**: 85 · **开放 issue**: 171 · **贡献者**: 17
+- **Star**: 1,013 · **Fork**: 85 · **开放 issue**: 171 · **贡献者**: 17
 
 ## 累计统计
 
-- **发布数**: 0 · **已合并 PR**: 783 · **开放 PR**: 1 · **已关闭 issue**: 169 · **开放 issue**: 2 · **提交数**: 1526
+- **发布数**: 0 · **已合并 PR**: 785 · **开放 PR**: 0 · **已关闭 issue**: 169 · **开放 issue**: 2 · **提交数**: 1526
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 33 | 1 | 2 | 1 | 34 |
-| last60d | 2026-10-23 | 0 | 50 | 1 | 3 | 1 | 65 |
-| 90d | 2026-09-23 | 0 | 81 | 1 | 4 | 1 | 114 |
-| last180d | 2026-06-25 | 0 | 152 | 1 | 11 | 1 | 220 |
-| 360d | 2025-12-27 | 0 | 240 | 1 | 26 | 2 | 384 |
-| last720d | 2025-01-01 | 0 | 457 | 1 | 50 | 2 | 684 |
+| 30d | 2026-11-23 | 0 | 34 | 0 | 2 | 1 | 34 |
+| last60d | 2026-10-24 | 0 | 52 | 0 | 3 | 1 | 65 |
+| 90d | 2026-09-24 | 0 | 82 | 0 | 4 | 1 | 114 |
+| last180d | 2026-06-26 | 0 | 152 | 0 | 11 | 1 | 220 |
+| 360d | 2025-12-28 | 0 | 242 | 0 | 26 | 2 | 384 |
+| last720d | 2025-01-02 | 0 | 459 | 0 | 50 | 2 | 684 |
 
 ## 改进这些数据
 
@@ -67,4 +67,4 @@ markdownlint-cli2 的安装元数据由 [x-cmd/install](https://github.com/x-cmd
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T04:38:32Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T03:51:07Z._
