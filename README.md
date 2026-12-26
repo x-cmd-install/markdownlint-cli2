@@ -41,33 +41,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,014 · **Forks**: 85 · **Open issues**: 171 · **Contributors**: 17
+- **Stars**: 1,015 · **Forks**: 85 · **Open issues**: 171 · **Contributors**: 17
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 785 · **Open PRs**: 1 · **Closed issues**: 169 · **Open issues**: 2 · **Commits**: 1526
+- **Releases**: 0 · **Merged PRs**: 788 · **Open PRs**: 1 · **Closed issues**: 169 · **Open issues**: 2 · **Commits**: 1526
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 30 | 1 | 2 | 1 | 34 |
-| last60d | 2026-10-25 | 0 | 52 | 1 | 3 | 1 | 65 |
-| 90d | 2026-09-25 | 0 | 81 | 1 | 4 | 1 | 114 |
-| last180d | 2026-06-27 | 0 | 152 | 1 | 11 | 1 | 220 |
-| 360d | 2025-12-29 | 0 | 242 | 1 | 26 | 2 | 384 |
-| last720d | 2025-01-03 | 0 | 459 | 1 | 50 | 2 | 684 |
-
-## Distribution status
-
-Reported by **18** distros on [repology.org](https://repology.org/project/markdownlint-cli2). **2** are ✅ on the latest upstream release, **15** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `0.24.2` | ⚠️ outdated |
-| Homebrew | `0.25.0` | ✅ latest |
-| Fedora rawhide | `0.24.2` | ⚠️ outdated |
-| Nix unstable | `0.24.2` | ⚠️ outdated |
+| 30d | 2026-11-26 | 0 | 30 | 1 | 2 | 1 | 34 |
+| last60d | 2026-10-27 | 0 | 50 | 1 | 3 | 1 | 65 |
+| 90d | 2026-09-27 | 0 | 84 | 1 | 4 | 1 | 114 |
+| last180d | 2026-06-29 | 0 | 152 | 1 | 11 | 1 | 220 |
+| 360d | 2025-12-31 | 0 | 245 | 1 | 26 | 2 | 384 |
+| last720d | 2025-01-05 | 0 | 462 | 1 | 50 | 2 | 684 |
 
 ## Improve this data
 
@@ -78,4 +67,4 @@ Install metadata for markdownlint-cli2 lives in the [x-cmd/install](https://gith
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T03:54:04Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T03:37:56Z._
